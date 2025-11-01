@@ -1,0 +1,137 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chatbot</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f5f5f5; }
+        #chatbox { 
+            width: 400px; 
+            margin: 50px auto; 
+            background: white; 
+            padding: 20px; 
+            border-radius: 10px; 
+            box-shadow: 0 0 10px #ccc; 
+        }
+        .message { margin: 10px 0; }
+        .user { text-align: right; color: blue; }
+        .bot { text-align: left; color: green; }
+    </style>
+</head>
+<body>
+    <div id="chatbox">
+        <h2>🤖 Multilingual Chatbot</h2>
+        <div id="messages"></div>
+        <input type="text" id="user_input" placeholder="Type your message..." style="width: 80%;">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+
+    <script>
+        async function sendMessage() {
+            let userInput = document.getElementById("user_input").value;
+            if (!userInput) return;
+
+            let messagesDiv = document.getElementById("messages");
+            messagesDiv.innerHTML += `<div class="message user">You: ${userInput}</div>`;
+
+            let response = await fetch("/chat", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ message: userInput })
+            });
+
+            let data = await response.json();
+
+            // ✅ FIX: show only the response text
+            messagesDiv.innerHTML += `<div class="message bot">Bot: ${data.response}</div>`;
+
+            document.getElementById("user_input").value = "";
+            messagesDiv.scrollTop = messagesDiv.scrollHeight; // auto-scroll
+        }
+    </script>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Chatbot</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    body { font-family: Arial, sans-serif; background:#f4f6f8; margin:0; padding:0; }
+    .container { max-width:700px; margin:40px auto; }
+    .card { background:#fff; padding:20px; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,0.06); }
+    #messages { height: 300px; overflow-y:auto; border:1px solid #eee; padding:10px; border-radius:6px; background:#fafafa; white-space:pre-wrap; }
+    .msg { margin:8px 0; }
+    .you { text-align:right; color:#0b66ff; }
+    .bot { text-align:left; color:#0a8a49; }
+    .input-row { margin-top:12px; display:flex; gap:8px; }
+    input[type="text"] { flex:1; padding:10px; border-radius:6px; border:1px solid #ddd; }
+    button { padding:10px 14px; border-radius:6px; border:none; background:#0b66ff; color:#fff; cursor:pointer; }
+    button:disabled{ background:#9bbefc; cursor:not-allowed; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h2>🤖 Multilingual Chatbot</h2>
+      <div id="messages"></div>
+
+      <div class="input-row">
+        <input id="user_input" type="text" placeholder="Type a message (or 'quit' to exit)" />
+        <button id="send_btn">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const messagesDiv = document.getElementById('messages');
+    const input = document.getElementById('user_input');
+    const sendBtn = document.getElementById('send_btn');
+
+    function appendMessage(text, who){
+      const d = document.createElement('div');
+      d.className = 'msg ' + (who === 'you' ? 'you' : 'bot');
+      // preserve newlines
+      d.innerHTML = (who === 'you' ? 'You: ' : 'Bot: ') + text.replace(/\n/g, "<br>");
+      messagesDiv.appendChild(d);
+      messagesDiv.scrollTop = messagesDiv.scrollHeight;
+    }
+
+    async function sendMessage(){
+      const text = input.value.trim();
+      if(!text) return;
+      appendMessage(text, 'you');
+      input.value = '';
+      sendBtn.disabled = true;
+      try {
+        const res = await fetch('/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ message: text })
+        });
+        const data = await res.json();
+        // data.response is expected to be a string (per app.py)
+        appendMessage(String(data.response), 'bot');
+
+        // if local exit keywords typed, optionally disable input
+        if (['quit','exit','bye','goodbye'].includes(text.toLowerCase())) {
+          input.disabled = true;
+          sendBtn.disabled = true;
+        }
+      } catch (err) {
+        appendMessage('Network error: ' + err.message, 'bot');
+      } finally {
+        sendBtn.disabled = false;
+        input.focus();
+      }
+    }
+
+    sendBtn.addEventListener('click', sendMessage);
+    input.addEventListener('keydown', (e) => { if (e.key === 'Enter') sendMessage(); });
+
+    // welcome message
+    appendMessage("Hi", 'bot');
+  </script>
+</body>
+</html>

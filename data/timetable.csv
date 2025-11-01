@@ -1,0 +1,416 @@
+﻿day,time,subject,faculty,room
+"y
+a
+d
+n
+o
+M",Time,S.Y.,,
+,Time,T. Y.,,
+,Time,B. E.,,
+"y
+a
+d
+s
+e
+u
+T",Time,S.Y.,,
+,Time,T. Y.,,
+,Time,B. E.,,
+"y
+a
+d
+s
+e
+n
+d
+e
+W",Time,S.Y.,,
+,Time,T. Y.,,
+,Time,B. E.,,
+"y
+a
+d
+s
+r
+u
+h
+T",Time,S.Y.,,
+,Time,T. Y.,,
+,Time,B. E.,,
+"y
+a
+d
+ir
+F",Time,S.Y.,,
+,Time,T. Y.,,
+,Time,B. E.,,
+"y
+a
+d
+r
+u
+ta
+S",Time,S.Y.,,
+,Time,T. Y.,,
+,Time,B. E.,,
+Class / Period,"9.15 AM To
+10.15 AM",1,,
+"y
+a
+d
+n
+o
+M","9.15 AM To
+10.15 AM",DM,SSK,115
+,"9.15 AM To
+10.15 AM",ML-A,"DL,MLCVL",
+,"9.15 AM To
+10.15 AM",MC,KSB,114
+"y
+a
+d
+s
+e
+u
+T","9.15 AM To
+10.15 AM",OOPL- A,"SL,MLCVL,DL",
+,"9.15 AM To
+10.15 AM",ML,PMP,115
+,"9.15 AM To
+10.15 AM",SPM,DVM,114
+"y
+a
+d
+s
+e
+n
+d
+e
+W","9.15 AM To
+10.15 AM",DSA,RVP,115
+,"9.15 AM To
+10.15 AM",PDA,PP,114
+,"9.15 AM To
+10.15 AM",LPIII-A,"SL,MLCVL,DL,ASR",
+"y
+a
+d
+s
+r
+u
+h
+T","9.15 AM To
+10.15 AM",DSAL- A,"MLCVL,DL,SL",
+,"9.15 AM To
+10.15 AM",TOC- A,SAT,115
+,"9.15 AM To
+10.15 AM",ISR,ASR,114
+,"9.15 AM To
+10.15 AM",Hon-CV,"PMP,IS",114
+,"9.15 AM To
+10.15 AM",Project- A,,
+"y
+a
+d
+r
+u
+ta
+S","9.15 AM To
+10.15 AM",MDM,SDL,
+Class / Period,"10.15 AM To
+11.15 AM",2,,
+"y
+a
+d
+n
+o
+M","10.15 AM To
+11.15 AM",PDS,PNK,115
+,"10.15 AM To
+11.15 AM",DL,RVP,114
+,"10.15 AM To
+11.15 AM",TOC,SAT,115
+,"10.15 AM To
+11.15 AM",ISR,ASR,114
+"y
+a
+d
+s
+e
+n
+d
+e
+W","10.15 AM To
+11.15 AM",OOP,KSB,115
+,"10.15 AM To
+11.15 AM",TOC,SAT,114
+,"10.15 AM To
+11.15 AM",WC,SSK,114
+"y
+a
+d
+ir
+F","10.15 AM To
+11.15 AM",MDM DS,DVM,114
+,"10.15 AM To
+11.15 AM","MDM Cyber
+Security","PNK,ASR",115
+"y
+a
+d
+n
+o
+M","11.15 AM
+To
+11.30
+AM","K
+A
+E
+R
+B
+T
+R
+O
+H
+S",,
+Class / Period,"11.30 AM To
+12.30 PM",3,,
+"y
+a
+d
+n
+o
+M","11.30 AM To
+12.30 PM",OOPL- B,"SL,DL,MLCVL",
+,"11.30 AM To
+12.30 PM",TOC,SAT,115
+,"11.30 AM To
+12.30 PM",SPM,DVM,114
+"y
+a
+d
+s
+e
+u
+T","11.30 AM To
+12.30 PM",DM,SSK,115
+,"11.30 AM To
+12.30 PM",PDA- A,"MLCVL,DL",
+,"11.30 AM To
+12.30 PM",MC,KSB,114
+"y
+a
+d
+s
+e
+n
+d
+e
+W","11.30 AM To
+12.30 PM",PDSL- A,"DL,MLCVL,SL",
+,"11.30 AM To
+12.30 PM",ML,PMP,114
+,"11.30 AM To
+12.30 PM",WC,SSK,115
+"y
+a
+d
+s
+r
+u
+h
+T","11.30 AM To
+12.30 PM",PS&AL-A & B,,115
+,"11.30 AM To
+12.30 PM",CP-A &B,"DL,MLCVL",
+,"11.30 AM To
+12.30 PM",DL,RVP,114
+"y
+a
+d
+ir
+F","11.30 AM To
+12.30 PM",MDM,SDL,
+,"11.30 AM To
+12.30 PM",MDM Cyber Security-A,"ITL,DL",
+,"11.30 AM To
+12.30 PM",Library,,
+"y
+a
+d
+r
+u
+ta
+S","11.30 AM To
+12.30 PM",MDM,SDL,
+Class / Period,"12.30 PM To
+1.30 PM",4,,
+,"12.30 PM To
+1.30 PM",ML,PMP,115
+,"12.30 PM To
+1.30 PM",WC,SSK,114
+"y
+a
+d
+s
+e
+u
+T","12.30 PM To
+1.30 PM",DSA,RVP,115
+,"12.30 PM To
+1.30 PM",Mentor,,
+,"12.30 PM To
+1.30 PM",CoI,,114
+,"12.30 PM To
+1.30 PM",ISR,ASR,115
+,"12.30 PM To
+1.30 PM",SPM,DVM,114
+"y
+a
+d
+n
+o
+M","1.30 PM
+To
+2.45 PM","K
+A
+E
+R
+B
+H
+C
+N
+U
+L",,
+Class / Period,"2.45PM To
+3.45 PM",5,,
+"y
+a
+d
+n
+o
+M","2.45PM To
+3.45 PM",OOP,KSB,115
+,"2.45PM To
+3.45 PM",PDA,PP,114
+,"2.45PM To
+3.45 PM",LPIII-A,"DL,SL,MLCVL",
+"y
+a
+d
+s
+e
+u
+T","2.45PM To
+3.45 PM",PS&A-,,115
+,"2.45PM To
+3.45 PM",PDA,PP,114
+,"2.45PM To
+3.45 PM",LPIV-A,"MLCVL,DL,SL",
+"y
+a
+d
+s
+e
+n
+d
+e
+W","2.45PM To
+3.45 PM",DM,SSK,115
+,"2.45PM To
+3.45 PM",PDA- C,"MLCVL,DL",
+,"2.45PM To
+3.45 PM",DL,RVP,114
+"y
+a
+d
+s
+r
+u
+h
+T","2.45PM To
+3.45 PM",Library,,
+,"2.45PM To
+3.45 PM",CP- A & B,,
+,"2.45PM To
+3.45 PM",Project- A,"ITL,SL,MLCVL",
+"y
+a
+d
+ir
+F","2.45PM To
+3.45 PM",MDM,ITL,
+,"2.45PM To
+3.45 PM",Hon - CVL Pract,"DL,SDL",
+Class / Period,"3.45PM To
+4.45 PM",6,,
+"y
+a
+d
+n
+o
+M","3.45PM To
+4.45 PM",DSA,RVP,115
+,"3.45PM To
+4.45 PM",UHV,,114
+"y
+a
+d
+s
+e
+u
+T","3.45PM To
+4.45 PM",OOP,KSB,115
+,"3.45PM To
+4.45 PM",UHV,,114
+"y
+a
+d
+s
+e
+n
+d
+e
+W","3.45PM To
+4.45 PM",Mentor,,
+,"3.45PM To
+4.45 PM",MC,KSB,114
+Class / Period,"5:00PM To
+6:00PM",7,,
+"y
+a
+d
+n
+o
+M","5:00PM To
+6:00PM","Open Elective- Cyber
+Laws",VB,115
+,"5:00PM To
+6:00PM",Open Elective -Cyber Laws,VB,115
+,"5:00PM To
+6:00PM",Hon-CV,IS,114
+"y
+a
+d
+s
+e
+n
+d
+e
+W","5:00PM To
+6:00PM",MDM DS,DVM,114
+,"5:00PM To
+6:00PM",MDM Cyber Security,"PNK,ASR",115
+"y
+a
+d
+s
+r
+u
+h
+T","5:00PM To
+6:00PM",Open Elective-Cyber Laws,VB,115
+,"5:00PM To
+6:00PM",Open Elective-Cyber Laws,VB,115
+,"5:00PM To
+6:00PM",Hon-CV,IS,114

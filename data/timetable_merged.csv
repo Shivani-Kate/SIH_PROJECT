@@ -1,0 +1,1228 @@
+day,time,subject,faculty,room,"y
+a
+D",Time,"9.15 AM To
+10.15 AM","10.15 AM To
+11.15 AM","11.15 AM
+To
+11.30
+AM","11.30 AM To
+12.30 PM","12.30 PM To
+1.30 PM","1.30 PM
+To
+2.45 PM","2.45PM To
+3.45 PM","3.45PM To
+4.45 PM","5:00PM To
+6:00PM",SE,"Discrete Mathematics (DM)-Mr. S. S.
+Kare(SSK)","Data Structures and Algorithms Lab (DSAL)-
+Mr.R.V.Panchal(RVP)","MDM Data Strudture- Mrs.
+D.V.Mehta(DVM)",Unnamed: 4,BE,"Information and Storage Retrieval(ISR) -Mr.
+A. S. Rajpure (ASR)","Laboratory Practice III (LP III) : Mr.S.S.Kare
+(SSK) ,Mr. A. S. Rajpure (ASR)"
+"y
+a
+d
+n
+o
+M",Time,S.Y.,,,,,,,,,,,,,,,,,,,,,
+,Time,T. Y.,,,,,,,,,,,,,,,,,,,,,
+,Time,B. E.,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+u
+T",Time,S.Y.,,,,,,,,,,,,,,,,,,,,,
+,Time,T. Y.,,,,,,,,,,,,,,,,,,,,,
+,Time,B. E.,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+n
+d
+e
+W",Time,S.Y.,,,,,,,,,,,,,,,,,,,,,
+,Time,T. Y.,,,,,,,,,,,,,,,,,,,,,
+,Time,B. E.,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+r
+u
+h
+T",Time,S.Y.,,,,,,,,,,,,,,,,,,,,,
+,Time,T. Y.,,,,,,,,,,,,,,,,,,,,,
+,Time,B. E.,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+ir
+F",Time,S.Y.,,,,,,,,,,,,,,,,,,,,,
+,Time,T. Y.,,,,,,,,,,,,,,,,,,,,,
+,Time,B. E.,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+r
+u
+ta
+S",Time,S.Y.,,,,,,,,,,,,,,,,,,,,,
+,Time,T. Y.,,,,,,,,,,,,,,,,,,,,,
+,Time,B. E.,,,,,,,,,,,,,,,,,,,,,
+Class / Period,"9.15 AM To
+10.15 AM",1,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+n
+o
+M","9.15 AM To
+10.15 AM",DM,SSK,115.0,,,,,,,,,,,,,,,,,,,
+,"9.15 AM To
+10.15 AM",ML-A,"DL,MLCVL",,,,,,,,,,,,,,,,,,,,
+,"9.15 AM To
+10.15 AM",MC,KSB,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+u
+T","9.15 AM To
+10.15 AM",OOPL- A,"SL,MLCVL,DL",,,,,,,,,,,,,,,,,,,,
+,"9.15 AM To
+10.15 AM",ML,PMP,115.0,,,,,,,,,,,,,,,,,,,
+,"9.15 AM To
+10.15 AM",SPM,DVM,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+n
+d
+e
+W","9.15 AM To
+10.15 AM",DSA,RVP,115.0,,,,,,,,,,,,,,,,,,,
+,"9.15 AM To
+10.15 AM",PDA,PP,114.0,,,,,,,,,,,,,,,,,,,
+,"9.15 AM To
+10.15 AM",LPIII-A,"SL,MLCVL,DL,ASR",,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+r
+u
+h
+T","9.15 AM To
+10.15 AM",DSAL- A,"MLCVL,DL,SL",,,,,,,,,,,,,,,,,,,,
+,"9.15 AM To
+10.15 AM",TOC- A,SAT,115.0,,,,,,,,,,,,,,,,,,,
+,"9.15 AM To
+10.15 AM",ISR,ASR,114.0,,,,,,,,,,,,,,,,,,,
+,"9.15 AM To
+10.15 AM",Hon-CV,"PMP,IS",114.0,,,,,,,,,,,,,,,,,,,
+,"9.15 AM To
+10.15 AM",Project- A,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+r
+u
+ta
+S","9.15 AM To
+10.15 AM",MDM,SDL,,,,,,,,,,,,,,,,,,,,
+Class / Period,"10.15 AM To
+11.15 AM",2,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+n
+o
+M","10.15 AM To
+11.15 AM",PDS,PNK,115.0,,,,,,,,,,,,,,,,,,,
+,"10.15 AM To
+11.15 AM",DL,RVP,114.0,,,,,,,,,,,,,,,,,,,
+,"10.15 AM To
+11.15 AM",TOC,SAT,115.0,,,,,,,,,,,,,,,,,,,
+,"10.15 AM To
+11.15 AM",ISR,ASR,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+n
+d
+e
+W","10.15 AM To
+11.15 AM",OOP,KSB,115.0,,,,,,,,,,,,,,,,,,,
+,"10.15 AM To
+11.15 AM",TOC,SAT,114.0,,,,,,,,,,,,,,,,,,,
+,"10.15 AM To
+11.15 AM",WC,SSK,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+ir
+F","10.15 AM To
+11.15 AM",MDM DS,DVM,114.0,,,,,,,,,,,,,,,,,,,
+,"10.15 AM To
+11.15 AM","MDM Cyber
+Security","PNK,ASR",115.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+n
+o
+M","11.15 AM
+To
+11.30
+AM","K
+A
+E
+R
+B
+T
+R
+O
+H
+S",,,,,,,,,,,,,,,,,,,,,
+Class / Period,"11.30 AM To
+12.30 PM",3,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+n
+o
+M","11.30 AM To
+12.30 PM",OOPL- B,"SL,DL,MLCVL",,,,,,,,,,,,,,,,,,,,
+,"11.30 AM To
+12.30 PM",TOC,SAT,115.0,,,,,,,,,,,,,,,,,,,
+,"11.30 AM To
+12.30 PM",SPM,DVM,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+u
+T","11.30 AM To
+12.30 PM",DM,SSK,115.0,,,,,,,,,,,,,,,,,,,
+,"11.30 AM To
+12.30 PM",PDA- A,"MLCVL,DL",,,,,,,,,,,,,,,,,,,,
+,"11.30 AM To
+12.30 PM",MC,KSB,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+n
+d
+e
+W","11.30 AM To
+12.30 PM",PDSL- A,"DL,MLCVL,SL",,,,,,,,,,,,,,,,,,,,
+,"11.30 AM To
+12.30 PM",ML,PMP,114.0,,,,,,,,,,,,,,,,,,,
+,"11.30 AM To
+12.30 PM",WC,SSK,115.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+r
+u
+h
+T","11.30 AM To
+12.30 PM",PS&AL-A & B,,115.0,,,,,,,,,,,,,,,,,,,
+,"11.30 AM To
+12.30 PM",CP-A &B,"DL,MLCVL",,,,,,,,,,,,,,,,,,,,
+,"11.30 AM To
+12.30 PM",DL,RVP,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+ir
+F","11.30 AM To
+12.30 PM",MDM,SDL,,,,,,,,,,,,,,,,,,,,
+,"11.30 AM To
+12.30 PM",MDM Cyber Security-A,"ITL,DL",,,,,,,,,,,,,,,,,,,,
+,"11.30 AM To
+12.30 PM",Library,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+r
+u
+ta
+S","11.30 AM To
+12.30 PM",MDM,SDL,,,,,,,,,,,,,,,,,,,,
+Class / Period,"12.30 PM To
+1.30 PM",4,,,,,,,,,,,,,,,,,,,,,
+,"12.30 PM To
+1.30 PM",ML,PMP,115.0,,,,,,,,,,,,,,,,,,,
+,"12.30 PM To
+1.30 PM",WC,SSK,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+u
+T","12.30 PM To
+1.30 PM",DSA,RVP,115.0,,,,,,,,,,,,,,,,,,,
+,"12.30 PM To
+1.30 PM",Mentor,,,,,,,,,,,,,,,,,,,,,
+,"12.30 PM To
+1.30 PM",CoI,,114.0,,,,,,,,,,,,,,,,,,,
+,"12.30 PM To
+1.30 PM",ISR,ASR,115.0,,,,,,,,,,,,,,,,,,,
+,"12.30 PM To
+1.30 PM",SPM,DVM,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+n
+o
+M","1.30 PM
+To
+2.45 PM","K
+A
+E
+R
+B
+H
+C
+N
+U
+L",,,,,,,,,,,,,,,,,,,,,
+Class / Period,"2.45PM To
+3.45 PM",5,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+n
+o
+M","2.45PM To
+3.45 PM",OOP,KSB,115.0,,,,,,,,,,,,,,,,,,,
+,"2.45PM To
+3.45 PM",PDA,PP,114.0,,,,,,,,,,,,,,,,,,,
+,"2.45PM To
+3.45 PM",LPIII-A,"DL,SL,MLCVL",,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+u
+T","2.45PM To
+3.45 PM",PS&A-,,115.0,,,,,,,,,,,,,,,,,,,
+,"2.45PM To
+3.45 PM",PDA,PP,114.0,,,,,,,,,,,,,,,,,,,
+,"2.45PM To
+3.45 PM",LPIV-A,"MLCVL,DL,SL",,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+n
+d
+e
+W","2.45PM To
+3.45 PM",DM,SSK,115.0,,,,,,,,,,,,,,,,,,,
+,"2.45PM To
+3.45 PM",PDA- C,"MLCVL,DL",,,,,,,,,,,,,,,,,,,,
+,"2.45PM To
+3.45 PM",DL,RVP,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+r
+u
+h
+T","2.45PM To
+3.45 PM",Library,,,,,,,,,,,,,,,,,,,,,
+,"2.45PM To
+3.45 PM",CP- A & B,,,,,,,,,,,,,,,,,,,,,
+,"2.45PM To
+3.45 PM",Project- A,"ITL,SL,MLCVL",,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+ir
+F","2.45PM To
+3.45 PM",MDM,ITL,,,,,,,,,,,,,,,,,,,,
+,"2.45PM To
+3.45 PM",Hon - CVL Pract,"DL,SDL",,,,,,,,,,,,,,,,,,,,
+Class / Period,"3.45PM To
+4.45 PM",6,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+n
+o
+M","3.45PM To
+4.45 PM",DSA,RVP,115.0,,,,,,,,,,,,,,,,,,,
+,"3.45PM To
+4.45 PM",UHV,,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+u
+T","3.45PM To
+4.45 PM",OOP,KSB,115.0,,,,,,,,,,,,,,,,,,,
+,"3.45PM To
+4.45 PM",UHV,,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+n
+d
+e
+W","3.45PM To
+4.45 PM",Mentor,,,,,,,,,,,,,,,,,,,,,
+,"3.45PM To
+4.45 PM",MC,KSB,114.0,,,,,,,,,,,,,,,,,,,
+Class / Period,"5:00PM To
+6:00PM",7,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+n
+o
+M","5:00PM To
+6:00PM","Open Elective- Cyber
+Laws",VB,115.0,,,,,,,,,,,,,,,,,,,
+,"5:00PM To
+6:00PM",Open Elective -Cyber Laws,VB,115.0,,,,,,,,,,,,,,,,,,,
+,"5:00PM To
+6:00PM",Hon-CV,IS,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+n
+d
+e
+W","5:00PM To
+6:00PM",MDM DS,DVM,114.0,,,,,,,,,,,,,,,,,,,
+,"5:00PM To
+6:00PM",MDM Cyber Security,"PNK,ASR",115.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+r
+u
+h
+T","5:00PM To
+6:00PM",Open Elective-Cyber Laws,VB,115.0,,,,,,,,,,,,,,,,,,,
+,"5:00PM To
+6:00PM",Open Elective-Cyber Laws,VB,115.0,,,,,,,,,,,,,,,,,,,
+,"5:00PM To
+6:00PM",Hon-CV,IS,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+n
+o
+M",Time,S.Y.,,,,,,,,,,,,,,,,,,,,,
+,Time,T. Y.,,,,,,,,,,,,,,,,,,,,,
+,Time,B. E.,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+u
+T",Time,S.Y.,,,,,,,,,,,,,,,,,,,,,
+,Time,T. Y.,,,,,,,,,,,,,,,,,,,,,
+,Time,B. E.,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+n
+d
+e
+W",Time,S.Y.,,,,,,,,,,,,,,,,,,,,,
+,Time,T. Y.,,,,,,,,,,,,,,,,,,,,,
+,Time,B. E.,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+r
+u
+h
+T",Time,S.Y.,,,,,,,,,,,,,,,,,,,,,
+,Time,T. Y.,,,,,,,,,,,,,,,,,,,,,
+,Time,B. E.,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+ir
+F",Time,S.Y.,,,,,,,,,,,,,,,,,,,,,
+,Time,T. Y.,,,,,,,,,,,,,,,,,,,,,
+,Time,B. E.,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+r
+u
+ta
+S",Time,S.Y.,,,,,,,,,,,,,,,,,,,,,
+,Time,T. Y.,,,,,,,,,,,,,,,,,,,,,
+,Time,B. E.,,,,,,,,,,,,,,,,,,,,,
+Class / Period,"9.15 AM To
+10.15 AM",1,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+n
+o
+M","9.15 AM To
+10.15 AM",DM,SSK,115.0,,,,,,,,,,,,,,,,,,,
+,"9.15 AM To
+10.15 AM",ML-A,"DL,MLCVL",,,,,,,,,,,,,,,,,,,,
+,"9.15 AM To
+10.15 AM",MC,KSB,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+u
+T","9.15 AM To
+10.15 AM",OOPL- A,"SL,MLCVL,DL",,,,,,,,,,,,,,,,,,,,
+,"9.15 AM To
+10.15 AM",ML,PMP,115.0,,,,,,,,,,,,,,,,,,,
+,"9.15 AM To
+10.15 AM",SPM,DVM,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+n
+d
+e
+W","9.15 AM To
+10.15 AM",DSA,RVP,115.0,,,,,,,,,,,,,,,,,,,
+,"9.15 AM To
+10.15 AM",PDA,PP,114.0,,,,,,,,,,,,,,,,,,,
+,"9.15 AM To
+10.15 AM",LPIII-A,"SL,MLCVL,DL,ASR",,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+r
+u
+h
+T","9.15 AM To
+10.15 AM",DSAL- A,"MLCVL,DL,SL",,,,,,,,,,,,,,,,,,,,
+,"9.15 AM To
+10.15 AM",TOC- A,SAT,115.0,,,,,,,,,,,,,,,,,,,
+,"9.15 AM To
+10.15 AM",ISR,ASR,114.0,,,,,,,,,,,,,,,,,,,
+,"9.15 AM To
+10.15 AM",Hon-CV,"PMP,IS",114.0,,,,,,,,,,,,,,,,,,,
+,"9.15 AM To
+10.15 AM",Project- A,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+r
+u
+ta
+S","9.15 AM To
+10.15 AM",MDM,SDL,,,,,,,,,,,,,,,,,,,,
+Class / Period,"10.15 AM To
+11.15 AM",2,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+n
+o
+M","10.15 AM To
+11.15 AM",PDS,PNK,115.0,,,,,,,,,,,,,,,,,,,
+,"10.15 AM To
+11.15 AM",DL,RVP,114.0,,,,,,,,,,,,,,,,,,,
+,"10.15 AM To
+11.15 AM",TOC,SAT,115.0,,,,,,,,,,,,,,,,,,,
+,"10.15 AM To
+11.15 AM",ISR,ASR,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+n
+d
+e
+W","10.15 AM To
+11.15 AM",OOP,KSB,115.0,,,,,,,,,,,,,,,,,,,
+,"10.15 AM To
+11.15 AM",TOC,SAT,114.0,,,,,,,,,,,,,,,,,,,
+,"10.15 AM To
+11.15 AM",WC,SSK,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+ir
+F","10.15 AM To
+11.15 AM",MDM DS,DVM,114.0,,,,,,,,,,,,,,,,,,,
+,"10.15 AM To
+11.15 AM","MDM Cyber
+Security","PNK,ASR",115.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+n
+o
+M","11.15 AM
+To
+11.30
+AM","K
+A
+E
+R
+B
+T
+R
+O
+H
+S",,,,,,,,,,,,,,,,,,,,,
+Class / Period,"11.30 AM To
+12.30 PM",3,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+n
+o
+M","11.30 AM To
+12.30 PM",OOPL- B,"SL,DL,MLCVL",,,,,,,,,,,,,,,,,,,,
+,"11.30 AM To
+12.30 PM",TOC,SAT,115.0,,,,,,,,,,,,,,,,,,,
+,"11.30 AM To
+12.30 PM",SPM,DVM,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+u
+T","11.30 AM To
+12.30 PM",DM,SSK,115.0,,,,,,,,,,,,,,,,,,,
+,"11.30 AM To
+12.30 PM",PDA- A,"MLCVL,DL",,,,,,,,,,,,,,,,,,,,
+,"11.30 AM To
+12.30 PM",MC,KSB,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+n
+d
+e
+W","11.30 AM To
+12.30 PM",PDSL- A,"DL,MLCVL,SL",,,,,,,,,,,,,,,,,,,,
+,"11.30 AM To
+12.30 PM",ML,PMP,114.0,,,,,,,,,,,,,,,,,,,
+,"11.30 AM To
+12.30 PM",WC,SSK,115.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+r
+u
+h
+T","11.30 AM To
+12.30 PM",PS&AL-A & B,,115.0,,,,,,,,,,,,,,,,,,,
+,"11.30 AM To
+12.30 PM",CP-A &B,"DL,MLCVL",,,,,,,,,,,,,,,,,,,,
+,"11.30 AM To
+12.30 PM",DL,RVP,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+ir
+F","11.30 AM To
+12.30 PM",MDM,SDL,,,,,,,,,,,,,,,,,,,,
+,"11.30 AM To
+12.30 PM",MDM Cyber Security-A,"ITL,DL",,,,,,,,,,,,,,,,,,,,
+,"11.30 AM To
+12.30 PM",Library,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+r
+u
+ta
+S","11.30 AM To
+12.30 PM",MDM,SDL,,,,,,,,,,,,,,,,,,,,
+Class / Period,"12.30 PM To
+1.30 PM",4,,,,,,,,,,,,,,,,,,,,,
+,"12.30 PM To
+1.30 PM",ML,PMP,115.0,,,,,,,,,,,,,,,,,,,
+,"12.30 PM To
+1.30 PM",WC,SSK,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+u
+T","12.30 PM To
+1.30 PM",DSA,RVP,115.0,,,,,,,,,,,,,,,,,,,
+,"12.30 PM To
+1.30 PM",Mentor,,,,,,,,,,,,,,,,,,,,,
+,"12.30 PM To
+1.30 PM",CoI,,114.0,,,,,,,,,,,,,,,,,,,
+,"12.30 PM To
+1.30 PM",ISR,ASR,115.0,,,,,,,,,,,,,,,,,,,
+,"12.30 PM To
+1.30 PM",SPM,DVM,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+n
+o
+M","1.30 PM
+To
+2.45 PM","K
+A
+E
+R
+B
+H
+C
+N
+U
+L",,,,,,,,,,,,,,,,,,,,,
+Class / Period,"2.45PM To
+3.45 PM",5,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+n
+o
+M","2.45PM To
+3.45 PM",OOP,KSB,115.0,,,,,,,,,,,,,,,,,,,
+,"2.45PM To
+3.45 PM",PDA,PP,114.0,,,,,,,,,,,,,,,,,,,
+,"2.45PM To
+3.45 PM",LPIII-A,"DL,SL,MLCVL",,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+u
+T","2.45PM To
+3.45 PM",PS&A-,,115.0,,,,,,,,,,,,,,,,,,,
+,"2.45PM To
+3.45 PM",PDA,PP,114.0,,,,,,,,,,,,,,,,,,,
+,"2.45PM To
+3.45 PM",LPIV-A,"MLCVL,DL,SL",,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+n
+d
+e
+W","2.45PM To
+3.45 PM",DM,SSK,115.0,,,,,,,,,,,,,,,,,,,
+,"2.45PM To
+3.45 PM",PDA- C,"MLCVL,DL",,,,,,,,,,,,,,,,,,,,
+,"2.45PM To
+3.45 PM",DL,RVP,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+r
+u
+h
+T","2.45PM To
+3.45 PM",Library,,,,,,,,,,,,,,,,,,,,,
+,"2.45PM To
+3.45 PM",CP- A & B,,,,,,,,,,,,,,,,,,,,,
+,"2.45PM To
+3.45 PM",Project- A,"ITL,SL,MLCVL",,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+ir
+F","2.45PM To
+3.45 PM",MDM,ITL,,,,,,,,,,,,,,,,,,,,
+,"2.45PM To
+3.45 PM",Hon - CVL Pract,"DL,SDL",,,,,,,,,,,,,,,,,,,,
+Class / Period,"3.45PM To
+4.45 PM",6,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+n
+o
+M","3.45PM To
+4.45 PM",DSA,RVP,115.0,,,,,,,,,,,,,,,,,,,
+,"3.45PM To
+4.45 PM",UHV,,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+u
+T","3.45PM To
+4.45 PM",OOP,KSB,115.0,,,,,,,,,,,,,,,,,,,
+,"3.45PM To
+4.45 PM",UHV,,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+n
+d
+e
+W","3.45PM To
+4.45 PM",Mentor,,,,,,,,,,,,,,,,,,,,,
+,"3.45PM To
+4.45 PM",MC,KSB,114.0,,,,,,,,,,,,,,,,,,,
+Class / Period,"5:00PM To
+6:00PM",7,,,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+n
+o
+M","5:00PM To
+6:00PM","Open Elective- Cyber
+Laws",VB,115.0,,,,,,,,,,,,,,,,,,,
+,"5:00PM To
+6:00PM",Open Elective -Cyber Laws,VB,115.0,,,,,,,,,,,,,,,,,,,
+,"5:00PM To
+6:00PM",Hon-CV,IS,114.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+e
+n
+d
+e
+W","5:00PM To
+6:00PM",MDM DS,DVM,114.0,,,,,,,,,,,,,,,,,,,
+,"5:00PM To
+6:00PM",MDM Cyber Security,"PNK,ASR",115.0,,,,,,,,,,,,,,,,,,,
+"y
+a
+d
+s
+r
+u
+h
+T","5:00PM To
+6:00PM",Open Elective-Cyber Laws,VB,115.0,,,,,,,,,,,,,,,,,,,
+,"5:00PM To
+6:00PM",Open Elective-Cyber Laws,VB,115.0,,,,,,,,,,,,,,,,,,,
+,"5:00PM To
+6:00PM",Hon-CV,IS,114.0,,,,,,,,,,,,,,,,,,,
+,,,,,Class / Period,,1,2,,3,4,,5,6,7,,,,,,,,
+,,,,,"y
+a
+d
+n
+o
+M",S.Y.,"DM (SSK)
+(115)","PDS(PNK)
+(115)","K
+A
+E
+R
+B
+T
+R
+O
+H
+S","OOPL- B (SL) KSB
+PDSL- C (DL) PNK
+DSAL- D (MLCVL) RVP",,"K
+A
+E
+R
+B
+H
+C
+N
+U
+L","OOP(KSB)
+(115)","DSA(RVP)
+(115)","Open Elective- Cyber
+Laws(VB)(115)",,,,,,,,
+,,,,,,T. Y.,"ML-A (DL) PMP
+PDA-B (MLCVL) PP
+CP-C,D (SDL,ITL) DVM",,,"TOC(SAT)
+(115)","ML(PMP)
+(115)",,"PDA(PP)
+(114)","UHV
+(114)","Open Elective -Cyber Laws
+(VB)(115)",,,,,,,,
+,,,,,,B. E.,"MC(KSB)
+(114)","DL(RVP)
+(114)",,"SPM(DVM)
+(114)","WC(SSK)
+(114)",,"LPIII-A (DL) ASR
+LPIII-B (SL) SSK
+Project- C (MLCVL)",,,,,,,,,,
+,,,,,"y
+a
+d
+s
+e
+u
+T",S.Y.,"OOPL- A (SL) KSB
+DSAL- C (MLCVL) RVP
+PDSL-D (DL) PNK",,,DM (SSK) (115),"DSA(RVP)
+(115)",,"PS&A-(ABP/T1)
+(115)","OOP(KSB)
+(115)",,,,,,,,,
+,,,,,,T. Y.,"ML(PMP)
+(115)","TOC(SAT)
+(115)",,"PDA- A (MLCVL) PP
+ML-B (DL) PMP
+CP-C & D (SDL,ITL) DVM",,,PDA(PP)(114),"UHV
+(114)","Hon-CV(PMP )(114)
+Honor-Info. Security (IS)-PP-
+(115)",,,,,,,,
+,,,,,,B. E.,"SPM(DVM)
+(114)","ISR(ASR)
+(114)",,MC(KSB)(114),Mentor,,"LPIV-A (MLCVL) SAT
+LPIII-B (DL) ASR
+LPIII-C (SL) SSK",,,,,,,,,,
+,,,,,"y
+a
+d
+s
+e
+n
+d
+e
+W",S.Y.,"DSA(RVP)
+(115)","OOP(KSB)
+(115)",,"PDSL- A (DL) PNK
+DSAL-B (MLCVL) RVP
+OOPL- D (SL) KSB",,,"DM (SSK)
+(115)",Mentor,MDM DS (DVM) (114),,,,,,,,
+,,,,,,T. Y.,"PDA(PP)
+(114)","TOC(SAT)
+(114)",,ML(PMP)(114),"CoI(Audit
+Course)(114)",,"PDA- C (MLCVL) PP
+ML-D (DL) PMP",,"MDM Cyber Security (PNK)
+(115)
+MDM Full Stack (ASR)
+(Programming Lab) (108)",,,,,,,,
+,,,,,,B. E.,"LPIII-A(SL) SSK
+Project B- (MLCVL)
+LPIII-C (DL) (ASR)",,,WC(SSK)(115),ISR(ASR)(115),,"DL(RVP)
+(114)","MC(KSB)
+(114)",,,,,,,,,
+,,,,,"y
+a
+d
+s
+r
+u
+h
+T",S.Y.,"DSAL- A (MLCVL) RVP
+PDSL-B (DL) PNK
+OOPL- C (SL) KSB",,,"PS&AL-A & B (Language Lab -303-NB)
+ABP
+PS&AL-C & D (115)T1",,,Library,,"Open Elective-Cyber Laws
+(VB)(115)",,,,,,,,
+,,,,,,T. Y.,"TOC- A,B ,C,D (SAT)(115) Tut",,,"CP-A &B (ITL,SDL) KSB
+ML- C (DL) PMP
+PDA-D (MLCVL) PP",,,"CP- A & B (SDL,DL) KSB",,"Open Elective-Cyber Laws
+(VB)(115)",,,,,,,,
+,,,,,,B. E.,"ISR(ASR)
+(114)","WC(SSK)
+(114)",,"DL(RVP)
+(114)","SPM(DVM)
+(114)",,"Project- A(ITL)
+LPIV-B (SL)SAT
+LPIV-C (MLCVL) RVP",,,,,,,,,,
+,,,,,"y
+a
+d
+ir
+F",S.Y.,,"MDM DS (DVM)
+(114)",,MDM:DS -A (SDL) DVM,,,MDM:DS-B (ITL) DVM,,,,,,,,,,
+,,,,,,T. Y.,"Hon-CV (PMP)
+(114)
+Honor-Informaion
+Security (IS)-PP-
+(115)","MDM Cyber
+Security (PNK)
+(115)
+MDM Full Stack
+(ASR)
+(Programming
+Lab) (108 )",,"MDM Cyber Security-A (ITL) PNK
+MDM Cyber Security-B (DL) SSK
+MDM Full Stack-A,B (MLCVL & SL) ASR",,,"Hon - CVL Pract (DL) PMP
+Honor-Informaion Security Lab- Pract -
+(SDL) SSK
+MDM Cyber Security Lab-C & D (MLCVL
+& SL) PNK",,"Hon-CV (PMP )(114)
+Honor-Informaion Security (IS)-
+PP-(115)",,,,,,,,
+,,,,,,B. E.,"Project- A,B,C (MLCVL,SL, ITL)",,,Library,,,,,,,,,,,,,
+,,,,,"y
+a
+d
+r
+u
+ta
+S",S.Y.,MDM:DS -C(SDL) DVM,,,MDM:DS-D(SDL) DVM,,,,,,,,,,,,,
+,,,,,,T. Y.,,,,,,,,,,,,,,,,,
+,,,,,,B. E.,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,"Data Structures and Algorithms (DSA)-
+Mr.R.V.Panchal(RVP)","Object Oriented Programming Lab (OOPL)-
+Mr.K. S. Bhagwat(KSB)",MDM - Data Strudture Lab- Mrs. D.V.Mehta(DVM),,,,
+,,,,,,,,,,,,,,,,,"Object Oriented Programming (OOP)-Mr.K.
+S. Bhagwat(KSB)","Python for Data Science Lab (PDSL)-Mrs.P.
+N. Kokare(PNK)",Open Elective- Cyber Law(CL)-Mr.V.Bansode(VB),,,,
+,,,,,,,,,,,,,,,,,"Python for Data Science(PDS)-Mrs.P. N.
+Kokare(PNK)","Public Speaking and Aptitude Lab(PS & AL)-
+(ABP/T1)",,,,,
+,,,,,,,,,,,,,,,,,Public Speaking and Aptitude(PS & A)-(cid:10)Dr.A.B.Patil(ABP),,,,,,
+,,,,,,,,,,,,,,,,TE,"Theory of Computation (TOC)-Dr.S.A.Takale
+(SAT)","Python for Data Analytics Lab (PDA)-Dr.P.
+M. Paithane(PP)",Constitution of India(CoI),,,,
+,,,,,,,,,,,,,,,,,Machine Learning (ML) -Mr.P.M.Patil(PMP),"Machine Learning Lab (ML) -
+Mr.P.M.Patil(PMP)",,,,,
+,,,,,,,,,,,,,,,,,"Python for Data Analytics(PDA)-Dr.P. M.
+Paithane(PP)",Honor-Computer Vision -Mr.P.M.Patil(PMP),Honor-Computer Vision Lab (AIL Pract)-Mr.P.M.Patil(PMP),,,,
+,,,,,,,,,,,,,,,,,"Community Project-(CP)-Mr.K.S.Bhagwat,
+Mrs.D.V.Mehta","Honor-Informaion Security (IS)-
+Dr.P.M.Paithane (PP)",Honor-Informaion Security Lab(ISL)-Mr.S.S.Kare(SSK),,,,
+,,,,,,,,,,,,,,,,,"Open Elective-Cyber Laws(CL)-
+Mr.V.Bansode(VB)",MDM Full Stack- Mr. A. S. Rajpure (ASR),MDM Full Stack Lab- Mr. A. S. Rajpure (ASR),,,,
+,,,,,,,,,,,,,,,,,Universal Human Values - UHV,MDM Cyber Security- Ms. P.N.Kokare (PNK),"M DM Cyber Security Lab- Mr.S.S.Kare(SSK), Mrs.P.N.Kokare(PNK)",,,,
+,,,,,,,,,,,,,,,,,,,,,,"Software Project Management (SPM)-
+Mrs.D.V. Mehta(DVM)","Laboratory Practice IV (LP IV) : -Dr.
+S.A.Takale(SAT), Mr.R.V.Panchal(RVP)"
+,,,,,,,,,,,,,,,,,,,,,,Deep Learning (DL) -Mr.R.V.Panchal(RVP),Project Work (Respective Guide)
+,,,,,,,,,,,,,,,,,,,,,,"Mobile Computing (MC) (Elective III)- Mr.
+K.S.Bhagwat(KSB)",
+,,,,,,,,,,,,,,,,,,,,,,"Wireless Communication (WC)(Elective IV)-
+Mr.S.S.Kare",
+,,,,,Class / Period,,1,2,,3,4,,5,6,7,,,,,,,,
+,,,,,"y
+a
+d
+n
+o
+M",S.Y.,"DM (SSK)
+(115)","PDS(PNK)
+(115)","K
+A
+E
+R
+B
+T
+R
+O
+H
+S","OOPL- B (SL) KSB
+PDSL- C (DL) PNK
+DSAL- D (MLCVL) RVP",,"K
+A
+E
+R
+B
+H
+C
+N
+U
+L","OOP(KSB)
+(115)","DSA(RVP)
+(115)","Open Elective- Cyber
+Laws(VB)(115)",,,,,,,,
+,,,,,,T. Y.,"ML-A (DL) PMP
+PDA-B (MLCVL) PP
+CP-C,D (SDL,ITL) DVM",,,"TOC(SAT)
+(115)","ML(PMP)
+(115)",,"PDA(PP)
+(114)","UHV
+(114)","Open Elective -Cyber Laws
+(VB)(115)",,,,,,,,
+,,,,,,B. E.,"MC(KSB)
+(114)","DL(RVP)
+(114)",,"SPM(DVM)
+(114)","WC(SSK)
+(114)",,"LPIII-A (DL) ASR
+LPIII-B (SL) SSK
+Project- C (MLCVL)",,,,,,,,,,
+,,,,,"y
+a
+d
+s
+e
+u
+T",S.Y.,"OOPL- A (SL) KSB
+DSAL- C (MLCVL) RVP
+PDSL-D (DL) PNK",,,DM (SSK) (115),"DSA(RVP)
+(115)",,"PS&A-(ABP/T1)
+(115)","OOP(KSB)
+(115)",,,,,,,,,
+,,,,,,T. Y.,"ML(PMP)
+(115)","TOC(SAT)
+(115)",,"PDA- A (MLCVL) PP
+ML-B (DL) PMP
+CP-C & D (SDL,ITL) DVM",,,PDA(PP)(114),"UHV
+(114)","Hon-CV(PMP )(114)
+Honor-Info. Security (IS)-PP-
+(115)",,,,,,,,
+,,,,,,B. E.,"SPM(DVM)
+(114)","ISR(ASR)
+(114)",,MC(KSB)(114),Mentor,,"LPIV-A (MLCVL) SAT
+LPIII-B (DL) ASR
+LPIII-C (SL) SSK",,,,,,,,,,
+,,,,,"y
+a
+d
+s
+e
+n
+d
+e
+W",S.Y.,"DSA(RVP)
+(115)","OOP(KSB)
+(115)",,"PDSL- A (DL) PNK
+DSAL-B (MLCVL) RVP
+OOPL- D (SL) KSB",,,"DM (SSK)
+(115)",Mentor,MDM DS (DVM) (114),,,,,,,,
+,,,,,,T. Y.,"PDA(PP)
+(114)","TOC(SAT)
+(114)",,ML(PMP)(114),"CoI(Audit
+Course)(114)",,"PDA- C (MLCVL) PP
+ML-D (DL) PMP",,"MDM Cyber Security (PNK)
+(115)
+MDM Full Stack (ASR)
+(Programming Lab) (108)",,,,,,,,
+,,,,,,B. E.,"LPIII-A(SL) SSK
+Project B- (MLCVL)
+LPIII-C (DL) (ASR)",,,WC(SSK)(115),ISR(ASR)(115),,"DL(RVP)
+(114)","MC(KSB)
+(114)",,,,,,,,,
+,,,,,"y
+a
+d
+s
+r
+u
+h
+T",S.Y.,"DSAL- A (MLCVL) RVP
+PDSL-B (DL) PNK
+OOPL- C (SL) KSB",,,"PS&AL-A & B (Language Lab -303-NB)
+ABP
+PS&AL-C & D (115)T1",,,Library,,"Open Elective-Cyber Laws
+(VB)(115)",,,,,,,,
+,,,,,,T. Y.,"TOC- A,B ,C,D (SAT)(115) Tut",,,"CP-A &B (ITL,SDL) KSB
+ML- C (DL) PMP
+PDA-D (MLCVL) PP",,,"CP- A & B (SDL,DL) KSB",,"Open Elective-Cyber Laws
+(VB)(115)",,,,,,,,
+,,,,,,B. E.,"ISR(ASR)
+(114)","WC(SSK)
+(114)",,"DL(RVP)
+(114)","SPM(DVM)
+(114)",,"Project- A(ITL)
+LPIV-B (SL)SAT
+LPIV-C (MLCVL) RVP",,,,,,,,,,
+,,,,,"y
+a
+d
+ir
+F",S.Y.,,"MDM DS (DVM)
+(114)",,MDM:DS -A (SDL) DVM,,,MDM:DS-B (ITL) DVM,,,,,,,,,,
+,,,,,,T. Y.,"Hon-CV (PMP)
+(114)
+Honor-Informaion
+Security (IS)-PP-
+(115)","MDM Cyber
+Security (PNK)
+(115)
+MDM Full Stack
+(ASR)
+(Programming
+Lab) (108 )",,"MDM Cyber Security-A (ITL) PNK
+MDM Cyber Security-B (DL) SSK
+MDM Full Stack-A,B (MLCVL & SL) ASR",,,"Hon - CVL Pract (DL) PMP
+Honor-Informaion Security Lab- Pract -
+(SDL) SSK
+MDM Cyber Security Lab-C & D (MLCVL
+& SL) PNK",,"Hon-CV (PMP )(114)
+Honor-Informaion Security (IS)-
+PP-(115)",,,,,,,,
+,,,,,,B. E.,"Project- A,B,C (MLCVL,SL, ITL)",,,Library,,,,,,,,,,,,,
+,,,,,"y
+a
+d
+r
+u
+ta
+S",S.Y.,MDM:DS -C(SDL) DVM,,,MDM:DS-D(SDL) DVM,,,,,,,,,,,,,
+,,,,,,T. Y.,,,,,,,,,,,,,,,,,
+,,,,,,B. E.,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,"Data Structures and Algorithms (DSA)-
+Mr.R.V.Panchal(RVP)","Object Oriented Programming Lab (OOPL)-
+Mr.K. S. Bhagwat(KSB)",MDM - Data Strudture Lab- Mrs. D.V.Mehta(DVM),,,,
+,,,,,,,,,,,,,,,,,"Object Oriented Programming (OOP)-Mr.K.
+S. Bhagwat(KSB)","Python for Data Science Lab (PDSL)-Mrs.P.
+N. Kokare(PNK)",Open Elective- Cyber Law(CL)-Mr.V.Bansode(VB),,,,
+,,,,,,,,,,,,,,,,,"Python for Data Science(PDS)-Mrs.P. N.
+Kokare(PNK)","Public Speaking and Aptitude Lab(PS & AL)-
+(ABP/T1)",,,,,
+,,,,,,,,,,,,,,,,,Public Speaking and Aptitude(PS & A)-(cid:10)Dr.A.B.Patil(ABP),,,,,,
+,,,,,,,,,,,,,,,,TE,"Theory of Computation (TOC)-Dr.S.A.Takale
+(SAT)","Python for Data Analytics Lab (PDA)-Dr.P.
+M. Paithane(PP)",Constitution of India(CoI),,,,
+,,,,,,,,,,,,,,,,,Machine Learning (ML) -Mr.P.M.Patil(PMP),"Machine Learning Lab (ML) -
+Mr.P.M.Patil(PMP)",,,,,
+,,,,,,,,,,,,,,,,,"Python for Data Analytics(PDA)-Dr.P. M.
+Paithane(PP)",Honor-Computer Vision -Mr.P.M.Patil(PMP),Honor-Computer Vision Lab (AIL Pract)-Mr.P.M.Patil(PMP),,,,
+,,,,,,,,,,,,,,,,,"Community Project-(CP)-Mr.K.S.Bhagwat,
+Mrs.D.V.Mehta","Honor-Informaion Security (IS)-
+Dr.P.M.Paithane (PP)",Honor-Informaion Security Lab(ISL)-Mr.S.S.Kare(SSK),,,,
+,,,,,,,,,,,,,,,,,"Open Elective-Cyber Laws(CL)-
+Mr.V.Bansode(VB)",MDM Full Stack- Mr. A. S. Rajpure (ASR),MDM Full Stack Lab- Mr. A. S. Rajpure (ASR),,,,
+,,,,,,,,,,,,,,,,,Universal Human Values - UHV,MDM Cyber Security- Ms. P.N.Kokare (PNK),"M DM Cyber Security Lab- Mr.S.S.Kare(SSK), Mrs.P.N.Kokare(PNK)",,,,
+,,,,,,,,,,,,,,,,,,,,,,"Software Project Management (SPM)-
+Mrs.D.V. Mehta(DVM)","Laboratory Practice IV (LP IV) : -Dr.
+S.A.Takale(SAT), Mr.R.V.Panchal(RVP)"
+,,,,,,,,,,,,,,,,,,,,,,Deep Learning (DL) -Mr.R.V.Panchal(RVP),Project Work (Respective Guide)
+,,,,,,,,,,,,,,,,,,,,,,"Mobile Computing (MC) (Elective III)- Mr.
+K.S.Bhagwat(KSB)",
+,,,,,,,,,,,,,,,,,,,,,,"Wireless Communication (WC)(Elective IV)-
+Mr.S.S.Kare",
